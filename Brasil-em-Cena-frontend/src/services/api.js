@@ -1,4 +1,4 @@
-const API = import.meta.env.VITE_API_URL || "https://brasil-em-cena-backend.onrender.com/api";
+const API = import.meta.env.VITE_API_URL || "https://brasil-em-cena-backend.onrender.com";
 async function pedir(url, opcoes) {
   let resposta;
   try {
