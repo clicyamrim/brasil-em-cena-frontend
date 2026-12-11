@@ -1,6 +1,4 @@
-// Por padrão usa a API rodando na sua máquina (uvicorn main:app --reload).
-// Se a API estiver em outro endereço, crie o arquivo .env com VITE_API_URL=https://.../api
-const API = import.meta.env.VITE_API_URL || "http://localhost:8000/api";
+const API = import.meta.env.VITE_API_URL || "https://brasil-em-cena-backend.onrender.com/api";
 async function pedir(url, opcoes) {
   let resposta;
   try {
